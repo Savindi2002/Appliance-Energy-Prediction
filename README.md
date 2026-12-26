@@ -35,9 +35,9 @@ The notebooks are designed for **Google Colab**.
 
 1. Download this repository and upload the folder to Google Drive (`MyDrive`).
 2. Check that the dataset is at `data/raw/energy_data_set.csv`.
-3. In each notebook, set the project path (replace `your-folder-name` with your Google Drive folder name):
+3. In each notebook, set the project path (replace `Appliance-Energy-Prediction` with your Google Drive folder name):
    ```python
-   base = '/content/drive/MyDrive/your-folder-name'
+   base = '/content/drive/MyDrive/Appliance-Energy-Prediction'
    ```
 4. After mounting Drive, install the dependencies:
    ```python
