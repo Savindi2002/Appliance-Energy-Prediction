@@ -35,9 +35,9 @@ The notebooks are designed for **Google Colab**.
 
 1. Download this repository and upload the folder to Google Drive (`MyDrive`).
 2. Check that the dataset is at `data/raw/energy_data_set.csv`.
-3. In each notebook, set the project path:
+3. In each notebook, set the project path (replace `your-folder-name` with your Google Drive folder name):
    ```python
-   base = '/content/drive/MyDrive/Appliance-Energy-Prediction'
+   base = '/content/drive/MyDrive/your-folder-name'
    ```
 4. After mounting Drive, install the dependencies:
    ```python
@@ -92,3 +92,7 @@ Random Forest was selected on **validation RMSE**. CNN-LSTM was the best deep le
 
 ## 6. Limitations
 The data covers one house for less than five months, and sudden energy spikes are difficult to predict.
+
+## 7. References
+1. Candanedo, L. M., Feldheim, V., & Deramaix, D. (2017). Data driven prediction models of energy use of appliances in a low-energy house. *Energy and Buildings*, 140, 81–97. https://doi.org/10.1016/j.enbuild.2017.01.083
+2. Candanedo, L. (2017). Appliances Energy Prediction [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5VC8G
