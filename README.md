@@ -26,7 +26,7 @@ Appliances Energy Prediction (UCI Machine Learning Repository): https://doi.org/
 ## How to Run (Google Colab)
 1. Copy the project folder to Google Drive.
 2. Open the notebooks in Colab.
-3. In each notebook, set `base` to your project folder path, for example `/content/drive/MyDrive/your-repo-name`.
+3. In each notebook, set `base` to your project folder path, for example `/content/drive/MyDrive/Appliance-Energy-Prediction`.
 4. Install the dependencies, using your project path:
    `!pip install -r /content/drive/MyDrive/Appliance-Energy-Prediction/requirements.txt`
 5. Run `01`, `02` and `03` in order. `00_setup` is only needed to create the folders.
